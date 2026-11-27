@@ -7,10 +7,18 @@
 GRIDZILLA expands the MPC Sample with virtual instruments, editable MIDI, a song arranger, a live mixer and effect automation. It runs from SD without flashing Akai firmware.
 
 
-**[Download GRIDZILLA 1.2.9](https://github.com/ZootedandRebooted/GRIDZILLA/releases/download/GRIDZILLA/GRIDZILLA.zip)**
+## GRIDZILLA for firmware 1.4 is ready
+
+**[Open the new GRIDZILLA-1.4 repository](https://github.com/ZootedandRebooted/GRIDZILLA-1.4)**
+
+The finished build supports **MPC Sample firmware 1.4.0.8 (d87ac8c12e9)** and includes standalone automatic startup, all nine Henry Skillz effects, and the screenshot gallery. After one-time installation, Gridzilla starts after a restart without a Mac or another Autorun Yes press.
+
+**[Download GRIDZILLA 1.4](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/latest)** · [1.4 installation and removal guide](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md)
 
 
-[GitHub release](https://github.com/ZootedandRebooted/GRIDZILLA/releases/tag/GRIDZILLA)
+## Legacy firmware 1.3 release
+
+The information below applies to the original firmware 1.3 build. [Download the legacy firmware 1.3 release](https://github.com/ZootedandRebooted/GRIDZILLA/releases/tag/GRIDZILLA). For firmware 1.4, use the new repository above.
 
 
 ## Fixed in 1.2.9
