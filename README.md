@@ -10,11 +10,16 @@ Build a beat on the pads, turn sequences into a song in the Arranger and mix whi
 
 [Installation and recovery](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md) · [Upgrading to R3](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md#upgrading-to-r3) · [SHA-256 checksum](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/latest/download/GRIDZILLA-1.4-SHA256SUMS.txt) · [Verification results](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/latest/download/GRIDZILLA-1.4-Verification.json)
 
+**[Hands-free startup](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md#hands-free-startup)** · Approve Autorun once during setup. After installation succeeds, leave the card inserted and power on. No further button presses are needed. If another app has an `autorun.sh` at the top of the card, use a separate card or back up that script first. Moving it disables that app’s automatic startup.
+
+**[Tested on an MPC Sample](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md#hardware-test-results)** · R3 started hands-free at 20 seconds. Audio was ready at about 26 seconds. All 16 Bank A sounds in the 909 Crisp kit responded to MIDI. The player also confirmed pad response and audible sound. A 36-hit beat at 100 BPM played without clipping or dropped frames in the stereo USB recording.
+
 > [!IMPORTANT]
-> Check the firmware on your MPC before installing. Back up your SD card and leave at least **1 GiB free**. R3 passed simulated installs, upgrades and rollbacks. Boot, playback and recovery still need testing on a physical MPC. Try a spare card first.
+> Back up your SD card, leave at least **1 GiB free** and use a spare card for the first install. The updated computer installer passed 14 checks on simulated cards. Clean-card setup and full recovery with this update remain untested on hardware.
 
 ## What changed in R3
 
+- The updated Mac and Linux installer detects competing startup scripts and offers a verified backup. If R3 already starts hands-free, you can keep your current installation.
 - The launcher skips a second start if GRIDZILLA is already running.
 - The installer checks the launcher and setup files before copying them. The runtime checks preset paths and bank checksum fields.
 - Upgrades preserve earlier release folders on the card. The compiled app, live mixer and 30 sound banks are unchanged.
