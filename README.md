@@ -1,72 +1,34 @@
-# GRIDZILLA | A complete beatmaking workstation on the MPC Sample
+# GRIDZILLA 1.4 R3 for Akai MPC Sample
 
-Keep the pad-first feel of the MPC Sample and bring MPC Live III–style production tools to it. Build, play, arrange and mix a whole beat on the hardware, without a computer in the session.
+Build a beat on the pads, turn sequences into a song in the Arranger and mix while it plays. GRIDZILLA runs from your SD card and supports up to 128 pad tracks, live looping and nine Henry Skillz effects.
 
-[Official Gridzilla site](https://zootedandrebooted.github.io/GRIDZILLA/)
+## [Download GRIDZILLA 1.4 R3](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/latest/download/GRIDZILLA-1.4.zip)
 
-## 🟢 [DOWNLOAD GRIDZILLA FOR FIRMWARE 1.4](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/download/v1.4.0/GRIDZILLA-1.4.zip)
+**Required firmware** · MPC Sample **1.4.0.8** (`d87ac8c12e9`)
 
-> [!TIP]
-> **Firmware 1.4 is ready.** The download includes the automatic-startup installer and all nine Henry Skillz effects.
-> [Open the 1.4 repository](https://github.com/ZootedandRebooted/GRIDZILLA-1.4) · [Read the 1.4 installation guide](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md)
+**Download** · `GRIDZILLA-1.4.zip` · 776 MiB · Compiled app, installer, recovery tool and sound banks
 
-| Firmware | Repository | Download |
-| --- | --- | --- |
-| **1.4** | **[GRIDZILLA-1.4](https://github.com/ZootedandRebooted/GRIDZILLA-1.4)** | [Download for firmware 1.4](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/latest) |
-| **1.3** | **GRIDZILLA — this repository** | [Download for firmware 1.3](https://github.com/ZootedandRebooted/GRIDZILLA/releases/tag/GRIDZILLA) |
+[Installation and recovery](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md) · [Upgrading to R3](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md#upgrading-to-r3) · [SHA-256 checksum](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/latest/download/GRIDZILLA-1.4-SHA256SUMS.txt) · [Verification results](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/latest/download/GRIDZILLA-1.4-Verification.json)
 
-The two builds have separate downloads and installation instructions. The firmware 1.4 build includes automatic startup.
+> [!IMPORTANT]
+> Check the firmware on your MPC before installing. Back up your SD card and leave at least **1 GiB free**. R3 passed simulated installs, upgrades and rollbacks. Boot, playback and recovery still need testing on a physical MPC. Try a spare card first.
 
-[See the new Mixer, Arranger, and Articulation demo screens](https://zootedandrebooted.github.io/GRIDZILLA/#latest-screens) · [Illustrated 1.4 Mixer guide](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/MIXER-GUIDE.md)
+## What changed in R3
 
-The current public 1.4 ZIP includes the December 11 tested build with live articulation preview. See the [current workstation feature list](https://github.com/ZootedandRebooted/GRIDZILLA-1.4#workstation-features). The separate firmware 1.3 package below remains unchanged.
+- The launcher skips a second start if GRIDZILLA is already running.
+- The installer checks the launcher and setup files before copying them. The runtime checks preset paths and bank checksum fields.
+- Upgrades preserve earlier release folders on the card. The compiled app, live mixer and 30 sound banks are unchanged.
 
----
+## Get started
 
-# GRIDZILLA for firmware 1.3
+1. [Verify the ZIP](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md#verify-the-download) before extracting it.
+2. Follow the [installation guide](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md#install) to prepare the card and enable automatic startup. If you’re upgrading, follow the [R3 upgrade steps](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/INSTALLATION.md#upgrading-to-r3) first.
+3. Accept the one-time Autorun prompt. After installation succeeds, restart with the card inserted and allow 20–30 seconds for startup.
 
-Everything below describes the **firmware 1.3** build. Its application version is **1.2.9**.
+## Explore GRIDZILLA
 
-## Fixed in 1.2.9
+[Official website](https://zootedandrebooted.github.io/GRIDZILLA/) · [Workstation features](https://github.com/ZootedandRebooted/GRIDZILLA-1.4#workstation-features) · [Mixer, Arranger and Articulation guide](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/blob/main/MIXER-GUIDE.md) · [Screenshots](https://zootedandrebooted.github.io/GRIDZILLA/#latest-screens)
 
-- Melodic mode displays recorded notes at their actual pitches immediately, without pressing Transpose.
-- Removed the stopped-state “STOP” text from the Arranger bar.
-- Includes the existing Transpose and Arranger improvements.
-
-Verified on the MPC Sample, including startup and preservation of the current session.
-
-This repository distributes the end-user installation package, documentation, and media. Gridzilla implementation source and development files are not included.
-
-## What’s included
-
-
-- **GRIDZILLA.zip** — the `autorun` and `WaveGrid` installation folders, PDF guide and video.
-- **GRIDZILLA-User-Guide.pdf** — a 23-page illustrated walkthrough covering installation, controls, recording, editing, arranging, mixing and automation.
-- **GRIDZILLA-Video.mov** — the video walkthrough.
-
-
-## Make the whole track
-
-
-- Play virtual instruments and one-pad chords, from triads through 13ths.
-- Edit notes in the pad grid or Melodic piano roll. Use recording SNAP to place new notes on the selected grid.
-- Build songs from sequences in Arranger.
-- Mix while the song plays, with pad faders, MUTE, SOLO, meters and a MASTER channel.
-- Add EQ, Saturation, Delay, Reverb, Limiter, compressor and Flex Beat inserts.
-- Record effect automation or place individual Flex Beat ON/OFF points with Undo.
-
-
-## Install
-
-
-1. Save your project and back up your SD card.
-2. Power off the MPC before removing the card.
-3. Unzip the download and follow the PDF’s first-install or update steps. Keep your existing projects and samples.
-4. Safely eject the card, put it back in the MPC and start up.
-
-
-Stem export is not included in this release.
-
+The [GRIDZILLA-1.4 repository](https://github.com/ZootedandRebooted/GRIDZILLA-1.4) hosts the current [R3 release](https://github.com/ZootedandRebooted/GRIDZILLA-1.4/releases/latest). For firmware 1.4.0.8, use the R3 ZIP above. The files attached to this website repository’s release are archived for older firmware.
 
 Built by **TechMasterFlex / The Sound Factory NJ**.
-
